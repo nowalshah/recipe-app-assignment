@@ -1,40 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Recipe App – Foundations of Advanced Front-End Development
 
-## Getting Started
+## Overview
 
-First, run the development server:
+This project was developed as part of Assignment 1 for Foundations of Advanced Front-End Development. 
 
-```bash
+The goal of this assignment was to demonstrate understanding of core front-end concepts including:
+
+- React components
+- Props
+- State management using useState
+- Event handling
+- Conditional rendering
+- Basic styling using CSS
+- Next.js page routing
+
+The application is a simple Recipe App built using React and Next.js.
+
+---
+
+## Features
+
+### 1. Home Page
+- Displays a welcome message.
+- Introduces the purpose of the project.
+
+### 2. Navigation Bar
+- Allows navigation between:
+  - Home
+  - Recipes
+  - Add Recipe
+  - Trending
+
+### 3. Recipes Page
+- Displays a list of all recipes.
+- Uses props to receive data from `_app.js`.
+- Uses conditional rendering to show a message if no recipes exist.
+
+### 4. Add Recipe Page
+- Contains a form to add a new recipe.
+- Uses `useState` to manage form inputs.
+- Uses event handling for form submission.
+- Updates the main recipe list through a function passed as a prop.
+- Prevents submission if the title is empty.
+
+### 5. Trending Page
+- Filters and displays only recipes marked as trending.
+- Displays only the top 3 trending recipes.
+- Uses conditional rendering if no trending recipes are available.
+
+---
+
+## Concepts Demonstrated
+
+### Components
+The project includes multiple functional components such as:
+- Navbar
+- RecipeList
+- RecipeCard
+- AddRecipeForm
+- TrendingRecipes
+
+### Props
+Props are used to:
+- Pass recipes from `_app.js` to pages.
+- Pass the addRecipe function to the AddRecipeForm component.
+- Pass recipe details to RecipeCard.
+
+### State Management
+State is managed using `useState`:
+- Global recipe list in `_app.js`
+- Form input values in AddRecipeForm
+- Search functionality (if included)
+
+### Event Handling
+- Form submission for adding recipes
+- Input change handling for form and search
+- State updates triggered by user interaction
+
+### Conditional Rendering
+- Displays messages when no recipes are available.
+- Displays messages when no trending recipes exist.
+- Displays search results conditionally.
+
+---
+
+## Technologies Used
+
+- React
+- Next.js
+- JavaScript
+- HTML
+- CSS
+
+---
+
+## How to Run the Project
+
+1. Clone the repository:
+git clone <your-repository-link>
+
+
+2. Install dependencies:
+
+npm install
+
+
+3. Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+4. Open in browser:
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+http://localhost:3000
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Conclusion
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+This project demonstrates foundational front-end development skills using React and Next.js. It shows proper component structure, state management, event handling, and conditional rendering in a clean and simple web application.
